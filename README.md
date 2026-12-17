@@ -11,7 +11,7 @@ through a single, OpenAI-compatible API, simplifying integration and providing f
 2. **Configure Providers:**
     - Add your LLM providers to `config/meta-providers.yaml`.
     - Set up your API keys in a `.env` file. You can find resources for API keys
-      here: [https://github.com/cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources)
+      here: [https://github.com/mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis)
 
 3. **Start the Service:**
     - Run the gateway using: `uv run python -m uvicorn src.main:app --port 12345`
